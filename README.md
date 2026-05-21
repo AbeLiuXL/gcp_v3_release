@@ -336,7 +336,7 @@ L_concept = CLIP concept alignment loss (optional)
 | behavior | 2.0 | motion | 2.0 |
 | other | 1.0 | | |
 
-Higher weights for sign\_barrier, safe\_action, and collision emphasize difficult safety-critical QA nodes.
+Higher weights for sign\_barrier, safe\_action, and collision emphasize difficult safety-critical QA nodes. 
 
 ---
 
