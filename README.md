@@ -4,7 +4,7 @@
 
 **GCP-Attack V3** (`sg_attacker_gcp_global_v3`) is an untargeted adversarial attack against the LLaMA-Adapter based DriveLM VLM. It maximizes the cross-entropy loss on the model's clean (ground-truth) answers across all QA pairs in a driving scene, forcing the model to produce any output except the original answers.
 
-Key features compared to earlier versions (V1/V2):
+Key features:
 - **Untargeted**: maximizes CE of clean answer instead of pulling toward a semantic target; more general for heterogeneous QA subtypes
 - **Graph-context-guided node selection**: scores QA nodes by gradient influence, dependency prior, and semantic importance; focuses on {B, P3, P2, P1}
 - **Region- and attention-aware perturbation allocation**: spatially adaptive ε(u) from sky/object/background masks and sharpened attention priors

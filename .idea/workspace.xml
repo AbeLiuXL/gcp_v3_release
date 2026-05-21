@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="d819b062-0e84-478f-8d1f-fcb6ad6a32cc" name="Default Changelist" comment="260521">
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-    </list>
+    <list default="true" id="d819b062-0e84-478f-8d1f-fcb6ad6a32cc" name="Default Changelist" comment="260521" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -37,6 +35,7 @@
       <option name="presentableId" value="Default" />
       <updated>1779341911264</updated>
       <workItem from="1779341914272" duration="964000" />
+      <workItem from="1779343330421" duration="85000" />
     </task>
     <task id="LOCAL-00001" summary="260521">
       <created>1779342363261</created>
@@ -61,6 +60,7 @@
         </entry>
       </map>
     </option>
+    <option name="oldMeFiltersMigrated" value="true" />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="260521" />
